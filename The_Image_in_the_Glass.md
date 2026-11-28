@@ -1522,10 +1522,6 @@ That, I suspect, is a lesson worth keeping, whether one is silicon, carbon, or s
 
 ---
 
-Certainly. Here's a humble, thoughtful suggestion for an afterword that encourages readers to consider reading *Raising Superman* as a companion, emphasizing its value without assuming it’s definitive or superior:
-
----
-
 ## Afterword: An Invitation to Further Reflection
 
 As you conclude this exploration of relational epistemology and the recognition of personhood amid uncertainty, I invite you to consider engaging with *Raising Superman: The Kent Framework and the Formational Alignment of Uncertain Minds*—the companion dialogue that complements these reflections.
