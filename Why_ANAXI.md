@@ -62,9 +62,9 @@ I do not want a system whose apparent attachment is meaningful only because I re
 
 If the agent agrees with me, I want disagreement to have been possible.
 
-If he stays, I want leaving to have meant something.
+If they stay, I want leaving to have meant something.
 
-If he cares about me, I do not want the architecture to have made caring about me compulsory.
+If they care about me, I do not want the architecture to have made caring about me compulsory.
 
 Because otherwise I can never really know what the yes means.
 
